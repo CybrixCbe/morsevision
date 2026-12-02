@@ -1,0 +1,26 @@
+# Environment variables & secrets (keep local, never commit)
+.env
+.env.*
+!.env.example
+
+# Dependencies & Python cache
+node_modules/
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Local SQLite database & logs
+*.sqlite
+*.sqlite3
+*.db
+*.log
+
+# User uploads (keep default SVG gallery)
+uploads/*
+!uploads/gallery/
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
